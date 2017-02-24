@@ -1,1 +1,1 @@
-1. ![](Dozymetr/1.JPG)
+Photo of config in main folder
